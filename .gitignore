@@ -1,0 +1,28 @@
+# Build artifacts
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.idb
+*.pch
+*.lib
+*.exp
+*.log
+*.tlog
+*.suo
+*.user
+*.opendb
+*.iobj
+*.ipdb
+
+# Visual Studio
+.vs/
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+
+# Misc
+*.tmp
